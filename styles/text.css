@@ -1,0 +1,15 @@
+ .description {
+    font-family: roboto;
+    font-size: 30px;
+  }
+
+  .CEO {
+    color: red;
+    font-weight: bold;
+  }
+
+  .CEO:hover {
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+  }

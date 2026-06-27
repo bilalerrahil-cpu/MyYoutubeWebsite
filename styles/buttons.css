@@ -1,0 +1,60 @@
+
+  .subscribe-button {
+    background-color: #cb4ca9;
+    border: 13px solid #8B4513;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    margin: 8px 10px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: opacity 1s ease;
+    
+  }
+  .subscribe-button:hover {
+  opacity: 0.6;   
+   background-color: green;
+  }
+  .subscribe-button:active {
+  opacity: 0.4;
+  background-color: orange;
+}
+  .like-button {
+    background-color: #0c9cea;
+    border: 3px solid #8B4513;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    margin: 8px 10px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: background-color 3s ease, color 3s ease, opacity 2s ease box-shadow 3s ease;
+  }
+  .like-button:hover {
+    background-color: white;
+    color: #0c9cea;
+    opacity: 0.9;
+    box-shadow: 10px 8px 10px rgba(0, 0, 0, 0.5);
+  }
+  .like-button:active {
+    opacity: 0.6;
+  }
+  .share-button {
+    background-color: #0cea0c;
+    border: 1px solid #8B4513;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 24px;
+    margin: 8px 10px;
+    cursor: pointer;
+    border-radius: 12px;
+  }

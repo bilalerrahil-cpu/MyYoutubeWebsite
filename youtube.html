@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>  
+<head>
+  <title>YouTube.com Clone</title>
+  <style>
+    p {
+      font-family: roboto, arial;
+    }
+    .thumbnail {
+      width: 300px;
+      height: 300px;
+      object-fit: contain;
+      object-position: right;
+      display: block;
+      
+    }
+    .search-bar {
+      width: 300px;
+      height: 30px;
+      font-size: 20px;
+      display: block;
+    }
+
+   .video-preview {
+      width: 300px;
+      display: inline-block;
+      margin-right: 20px;
+      vertical-align: top;
+    }
+    .channel-picture {
+      display: inline-block;
+      width: 50px;
+      vertical-align: top;
+    }
+    .video-info {
+      display: inline-block;
+      width: 200px;
+      }
+    .profile-pic {
+      width: 40px;
+      border-radius: 50px;
+    }
+    .video-title {
+      margin-top: 0px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 14px;
+    }
+    .thumbnail-row {
+      margin-bottom: 12px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <input class="search-bar" type="text" placeholder="Search">
+  
+<div class="video-preview">
+    <div class="thumbnail-row"> 
+      <img class="thumbnail" src="thumbnails/youtube-image.avif">
+   </div>
+
+    <div>
+      <div class="channel-picture"> 
+        <img class="profile-pic" src="channel-pictures/profile-pic.jpeg"> 
+      </div>
+      <div class="video-info"> 
+        <p class="video-title">
+        Welcome to recitation
+        </p>
+
+       <p class="video-description">
+       Shuraim recitation
+       </p>
+
+       <p class="video-stats">
+       3.4M views &#183 6 months ago
+       </p>
+      </div>
+    </div>
+</div>
+
+<div class="video-preview">
+  <img class="thumbnail" src="thumbnails/youtube-image.avif">
+  
+    <p class="video-title">
+    Welcome to recitation
+   </p>
+
+   <p class="video-description">
+    Shuraim recitation
+   </p>
+
+   <p class="video-stats">
+    3.4M views &#183 6 months ago
+  </p>
+
+</div>
+
+
+</body>
+</html>
